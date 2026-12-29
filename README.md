@@ -22,6 +22,8 @@ Building enterprise-grade multi-agent systems with AI safety guardrails by day, 
 
 ⚖️ [**sentinel-rag**](https://github.com/sivagavvala/sentinel-rag) — Legal RAG with LoRA fine-tuned Qwen2.5-3B: Milvus vector search, field-level case chunking for Indian criminal law.
 
+🔧 [**task-go-proj**](https://github.com/sivagavvala/task-go-proj) — Go microservices: gRPC task & user services + GraphQL gateway (gqlgen), PostgreSQL, Docker Compose.
+
 ## Background
 
 - Currently at **Ascendion** as Platform Engineer — building a multi-cloud agentic AI platform (guardrails, multi-agent orchestration, LLM observability)
