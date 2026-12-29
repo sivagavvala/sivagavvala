@@ -18,9 +18,9 @@ Building enterprise-grade multi-agent systems with AI safety guardrails by day, 
 
 🏦 [**bank_agentic**](https://github.com/sivagavvala/bank_agentic) — Multi-agent banking system: CrewAI coordinator, 3 MCP-style FastAPI microservices, RBAC, guardrails, circuit breaker, Redis.
 
-📈 [**webapp-nse-ultra-minimal**](https://github.com/sivagavvala/webapp-nse-ultra-minimal) — NSE paper-trading bot: event-driven strategy on board-meeting filings. FastAPI + React + SQLite.
-
 🏛️ [**gov-schemes**](https://github.com/sivagavvala/gov-schemes) — RAG pipeline for Indian government schemes: Qdrant + BGE embeddings, eval framework (78% hit rate on 346 queries).
+
+⚖️ [**sentinel-rag**](https://github.com/sivagavvala/sentinel-rag) — Legal RAG with LoRA fine-tuned Qwen2.5-3B: Milvus vector search, field-level case chunking for Indian criminal law.
 
 ## Background
 
